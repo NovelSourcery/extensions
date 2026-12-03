@@ -74,13 +74,13 @@
         "name": "Quotev",
         "packageName": "eu.kanade.tachiyomi.novelextension.all.quotev",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-all.quotev-v1.6.2.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-all.quotev-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/all/quotev/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-all.quotev-v1.6.2.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-all.quotev-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -151,16 +151,38 @@
         "isNovel": true
       },
       {
+        "name": "Arab Novels",
+        "packageName": "eu.kanade.tachiyomi.novelextension.ar.arabnovels",
+        "resources": {
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-ar.arabnovels-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/ar/arabnovels/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-ar.arabnovels-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5672815383138905722",
+            "name": "Arab Novels",
+            "language": "ar",
+            "homeUrl": "https://arabnovels.com"
+          }
+        ],
+        "isNovel": true
+      },
+      {
         "name": "ArNovel",
         "packageName": "eu.kanade.tachiyomi.novelextension.ar.arnovel",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-ar.arnovel-v1.6.13.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-ar.arnovel-v1.6.14.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/ar/arnovel/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-ar.arnovel-v1.6.13.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-ar.arnovel-v1.6.14.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106013",
-        "versionName": "1.6.13",
+        "versionCode": "106014",
+        "versionName": "1.6.14",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -242,13 +264,13 @@
         "name": "HizoManga",
         "packageName": "eu.kanade.tachiyomi.novelextension.ar.hizomanga",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-ar.hizomanga-v1.6.16.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-ar.hizomanga-v1.6.17.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/ar/hizomanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-ar.hizomanga-v1.6.16.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-ar.hizomanga-v1.6.17.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106016",
-        "versionName": "1.6.16",
+        "versionCode": "106017",
+        "versionName": "1.6.17",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -264,13 +286,13 @@
         "name": "Kol Novel",
         "packageName": "eu.kanade.tachiyomi.novelextension.ar.kolnovel",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-ar.kolnovel-v1.6.13.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-ar.kolnovel-v1.6.14.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/ar/kolnovel/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-ar.kolnovel-v1.6.13.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-ar.kolnovel-v1.6.14.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106013",
-        "versionName": "1.6.13",
+        "versionCode": "106014",
+        "versionName": "1.6.14",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -374,13 +396,13 @@
         "name": "Novel Arab",
         "packageName": "eu.kanade.tachiyomi.novelextension.ar.novelarab",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-ar.novelarab-v1.6.14.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-ar.novelarab-v1.6.15.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/ar/novelarab/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-ar.novelarab-v1.6.14.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-ar.novelarab-v1.6.15.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106014",
-        "versionName": "1.6.14",
+        "versionCode": "106015",
+        "versionName": "1.6.15",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -396,13 +418,13 @@
         "name": "NovelsParadise",
         "packageName": "eu.kanade.tachiyomi.novelextension.ar.novelsparadise",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-ar.novelsparadise-v1.6.12.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-ar.novelsparadise-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/ar/novelsparadise/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-ar.novelsparadise-v1.6.12.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-ar.novelsparadise-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -554,13 +576,13 @@
         "name": "Riwyat",
         "packageName": "eu.kanade.tachiyomi.novelextension.ar.riwyat",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-ar.riwyat-v1.6.17.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-ar.riwyat-v1.6.18.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/ar/riwyat/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-ar.riwyat-v1.6.17.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-ar.riwyat-v1.6.18.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106017",
-        "versionName": "1.6.17",
+        "versionCode": "106018",
+        "versionName": "1.6.18",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -620,13 +642,13 @@
         "name": "Novgo",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.allnovelfull",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.allnovelfull-v1.6.20.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.allnovelfull-v1.6.21.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/allnovelfull/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.allnovelfull-v1.6.20.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.allnovelfull-v1.6.21.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106020",
-        "versionName": "1.6.20",
+        "versionCode": "106021",
+        "versionName": "1.6.21",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -752,13 +774,13 @@
         "name": "BoxNovel",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.boxnovel",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.boxnovel-v1.6.13.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.boxnovel-v1.6.14.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/boxnovel/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.boxnovel-v1.6.13.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.boxnovel-v1.6.14.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106013",
-        "versionName": "1.6.13",
+        "versionCode": "106014",
+        "versionName": "1.6.14",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -774,13 +796,13 @@
         "name": "Bright Novels",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.brightnovels",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.brightnovels-v1.6.11.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.brightnovels-v1.6.12.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.brightnovels-v1.6.11.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.brightnovels-v1.6.12.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106011",
-        "versionName": "1.6.11",
+        "versionCode": "106012",
+        "versionName": "1.6.12",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -796,9 +818,9 @@
         "name": "Byte Translations",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.bytetranslations",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.bytetranslations-v1.6.2.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.bytetranslations-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/bytetranslations/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.bytetranslations-v1.6.2.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.bytetranslations-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -862,13 +884,13 @@
         "name": "CitrusAurora",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.citrusaurora",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.citrusaurora-v1.6.12.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.citrusaurora-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.citrusaurora-v1.6.12.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.citrusaurora-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -884,9 +906,9 @@
         "name": "Crimson Scrolls",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.crimsonscrolls",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/8127392/tachiyomi-en.crimsonscrolls-v1.6.8.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.crimsonscrolls-v1.6.8.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/crimsonscrolls/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/8127392/tachiyomi-en.crimsonscrolls-v1.6.8.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.crimsonscrolls-v1.6.8.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106008",
@@ -928,13 +950,13 @@
         "name": "Dao Translate",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.daotranslate",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.daotranslate-v1.6.9.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.daotranslate-v1.6.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/daotranslate/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.daotranslate-v1.6.9.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.daotranslate-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106009",
-        "versionName": "1.6.9",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -950,13 +972,13 @@
         "name": "Divine Dao Library",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.divinedaolibrary",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.divinedaolibrary-v1.6.8.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.divinedaolibrary-v1.6.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/divinedaolibrary/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.divinedaolibrary-v1.6.8.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.divinedaolibrary-v1.6.9.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106008",
-        "versionName": "1.6.8",
+        "versionCode": "106009",
+        "versionName": "1.6.9",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -994,13 +1016,13 @@
         "name": "DragonTea",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.dragontea",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.dragontea-v1.6.12.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.dragontea-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.dragontea-v1.6.12.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.dragontea-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1016,13 +1038,13 @@
         "name": "DuskBlossoms",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.duskblossoms",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.duskblossoms-v1.6.12.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.duskblossoms-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.duskblossoms-v1.6.12.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.duskblossoms-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1035,16 +1057,38 @@
         "isNovel": true
       },
       {
+        "name": "Empire Novel",
+        "packageName": "eu.kanade.tachiyomi.novelextension.en.empirenovel",
+        "resources": {
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.empirenovel-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/empirenovel/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.empirenovel-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "1059497393205045170",
+            "name": "Empire Novel",
+            "language": "en",
+            "homeUrl": "https://www.empirenovel.com"
+          }
+        ],
+        "isNovel": true
+      },
+      {
         "name": "Eternalune",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.eternalune",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.eternalune-v1.6.12.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.eternalune-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.eternalune-v1.6.12.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.eternalune-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1060,13 +1104,13 @@
         "name": "EtudeTranslations",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.etudetranslations",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.etudetranslations-v1.6.12.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.etudetranslations-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.etudetranslations-v1.6.12.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.etudetranslations-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1123,16 +1167,38 @@
         "isNovel": true
       },
       {
+        "name": "Faq Wiki",
+        "packageName": "eu.kanade.tachiyomi.novelextension.en.faqwiki",
+        "resources": {
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.faqwiki-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/faqwiki/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.faqwiki-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5996489605556117924",
+            "name": "Faq Wiki",
+            "language": "en",
+            "homeUrl": "https://faqwiki.xyz"
+          }
+        ],
+        "isNovel": true
+      },
+      {
         "name": "Fenrirealm",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.fenrirealm",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.fenrirealm-v1.6.17.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.fenrirealm-v1.6.18.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/fenrirealm/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.fenrirealm-v1.6.17.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.fenrirealm-v1.6.18.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106017",
-        "versionName": "1.6.17",
+        "versionCode": "106018",
+        "versionName": "1.6.18",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1148,13 +1214,13 @@
         "name": "Fiction Zone",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.fictionzone",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.fictionzone-v1.6.15.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.fictionzone-v1.6.16.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/fictionzone/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.fictionzone-v1.6.15.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.fictionzone-v1.6.16.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106015",
-        "versionName": "1.6.15",
+        "versionCode": "106016",
+        "versionName": "1.6.16",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1192,13 +1258,13 @@
         "name": "Foxaholic",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.foxaholic",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.foxaholic-v1.6.12.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.foxaholic-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/foxaholic/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.foxaholic-v1.6.12.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.foxaholic-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1214,13 +1280,13 @@
         "name": "Foxaholic 18+",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.foxaholic18",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.foxaholic18-v1.6.12.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.foxaholic18-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/foxaholic18/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.foxaholic18-v1.6.12.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.foxaholic18-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -1258,13 +1324,13 @@
         "name": "FreeWebNovel",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.freewebnovel",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.freewebnovel-v1.6.23.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.freewebnovel-v1.6.24.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/freewebnovel/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.freewebnovel-v1.6.23.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.freewebnovel-v1.6.24.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106023",
-        "versionName": "1.6.23",
+        "versionCode": "106024",
+        "versionName": "1.6.24",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1343,23 +1409,23 @@
         "isNovel": true
       },
       {
-        "name": "Helio Scans",
+        "name": "Helheim Scans",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.helioscans",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.helioscans-v1.6.2.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.helioscans-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/helioscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.helioscans-v1.6.2.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.helioscans-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "6607150196856149616",
-            "name": "Helio Scans",
+            "name": "Helheim Scans",
             "language": "en",
-            "homeUrl": "https://helioscans.com"
+            "homeUrl": "https://helheimscans.net"
           }
         ],
         "isNovel": true
@@ -1368,13 +1434,13 @@
         "name": "Hiraeth Translation",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.hireaththranslation",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.hireaththranslation-v1.6.12.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.hireaththranslation-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/hireaththranslation/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.hireaththranslation-v1.6.12.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.hireaththranslation-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1412,13 +1478,13 @@
         "name": "IndraTranslations",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.indratranslations",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.indratranslations-v1.6.3.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.indratranslations-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/indratranslations/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.indratranslations-v1.6.3.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.indratranslations-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1434,13 +1500,13 @@
         "name": "Inkitt",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.inkitt",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.inkitt-v1.6.8.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.inkitt-v1.6.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.inkitt-v1.6.8.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.inkitt-v1.6.9.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106008",
-        "versionName": "1.6.8",
+        "versionCode": "106009",
+        "versionName": "1.6.9",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1456,9 +1522,9 @@
         "name": "JadeScrolls",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.jadescrolls",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/8127392/tachiyomi-en.jadescrolls-v1.6.2.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.jadescrolls-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/jadescrolls/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/8127392/tachiyomi-en.jadescrolls-v1.6.2.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.jadescrolls-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -1478,13 +1544,13 @@
         "name": "KatReadingCafe",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.katreadingcafe",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.katreadingcafe-v1.6.8.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.katreadingcafe-v1.6.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/katreadingcafe/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.katreadingcafe-v1.6.8.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.katreadingcafe-v1.6.9.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106008",
-        "versionName": "1.6.8",
+        "versionCode": "106009",
+        "versionName": "1.6.9",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1500,13 +1566,13 @@
         "name": "KDT Novels",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.kdtnovels",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/8127392/tachiyomi-en.kdtnovels-v1.6.6.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.kdtnovels-v1.6.7.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/kdtnovels/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/8127392/tachiyomi-en.kdtnovels-v1.6.6.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.kdtnovels-v1.6.7.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106006",
-        "versionName": "1.6.6",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1522,13 +1588,13 @@
         "name": "KnoxT",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.knoxt",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.knoxt-v1.6.9.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.knoxt-v1.6.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.knoxt-v1.6.9.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.knoxt-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106009",
-        "versionName": "1.6.9",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1544,9 +1610,9 @@
         "name": "Konkon",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.konkon",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.konkon-v1.6.10.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.konkon-v1.6.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/konkon/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.konkon-v1.6.10.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.konkon-v1.6.10.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106010",
@@ -1566,9 +1632,9 @@
         "name": "KuuPress",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.kuupress",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/8127392/tachiyomi-en.kuupress-v1.6.12.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.kuupress-v1.6.12.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/kuupress/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/8127392/tachiyomi-en.kuupress-v1.6.12.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.kuupress-v1.6.12.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106012",
@@ -1588,13 +1654,13 @@
         "name": "LazyGirlTranslations",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.lazygirltranslations",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.lazygirltranslations-v1.6.9.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.lazygirltranslations-v1.6.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.lazygirltranslations-v1.6.9.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.lazygirltranslations-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106009",
-        "versionName": "1.6.9",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1632,13 +1698,13 @@
         "name": "LibRead",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.libread",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.libread-v1.6.23.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.libread-v1.6.25.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/libread/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.libread-v1.6.23.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.libread-v1.6.25.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106023",
-        "versionName": "1.6.23",
+        "versionCode": "106025",
+        "versionName": "1.6.25",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1654,13 +1720,13 @@
         "name": "LightNovelHeaven",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.lightnovelheaven",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.lightnovelheaven-v1.6.12.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.lightnovelheaven-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.lightnovelheaven-v1.6.12.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.lightnovelheaven-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1676,13 +1742,13 @@
         "name": "LightNovel.to",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.lightnovelto",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/8127392/tachiyomi-en.lightnovelto-v1.6.2.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.lightnovelto-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/lightnovelto/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/8127392/tachiyomi-en.lightnovelto-v1.6.2.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.lightnovelto-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1720,13 +1786,13 @@
         "name": "LnCrawler",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.lncrawler",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/8127392/tachiyomi-en.lncrawler-v1.6.9.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.lncrawler-v1.6.11.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/8127392/tachiyomi-en.lncrawler-v1.6.9.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.lncrawler-v1.6.11.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106009",
-        "versionName": "1.6.9",
+        "versionCode": "106011",
+        "versionName": "1.6.11",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1786,13 +1852,13 @@
         "name": "LulloBox",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.lullobox",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.lullobox-v1.6.13.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.lullobox-v1.6.14.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.lullobox-v1.6.13.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.lullobox-v1.6.14.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106013",
-        "versionName": "1.6.13",
+        "versionCode": "106014",
+        "versionName": "1.6.14",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1808,13 +1874,13 @@
         "name": "Lunox Scans",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.lunoxscans",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.lunoxscans-v1.6.11.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.lunoxscans-v1.6.12.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/lunoxscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.lunoxscans-v1.6.11.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.lunoxscans-v1.6.12.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106011",
-        "versionName": "1.6.11",
+        "versionCode": "106012",
+        "versionName": "1.6.12",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1984,13 +2050,13 @@
         "name": "NoiceTranslations",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.noicetranslations",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.noicetranslations-v1.6.13.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.noicetranslations-v1.6.14.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.noicetranslations-v1.6.13.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.noicetranslations-v1.6.14.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106013",
-        "versionName": "1.6.13",
+        "versionCode": "106014",
+        "versionName": "1.6.14",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2028,9 +2094,9 @@
         "name": "Novel-Bin (com)",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.novelbincom",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/8127392/tachiyomi-en.novelbincom-v1.6.17.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novelbincom-v1.6.17.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/novelbincom/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/8127392/tachiyomi-en.novelbincom-v1.6.17.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novelbincom-v1.6.17.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106017",
@@ -2050,9 +2116,9 @@
         "name": "Novel-Bin (net)",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.novelbinnet",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/8127392/tachiyomi-en.novelbinnet-v1.6.18.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novelbinnet-v1.6.18.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/8127392/tachiyomi-en.novelbinnet-v1.6.18.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novelbinnet-v1.6.18.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106018",
@@ -2094,13 +2160,13 @@
         "name": "NovelBuddy",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.novelbuddy",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.novelbuddy-v1.6.10.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novelbuddy-v1.6.11.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/novelbuddy/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.novelbuddy-v1.6.10.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novelbuddy-v1.6.11.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106010",
-        "versionName": "1.6.10",
+        "versionCode": "106011",
+        "versionName": "1.6.11",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2130,6 +2196,28 @@
             "name": "NovelCool",
             "language": "en",
             "homeUrl": "https://novelcool.com"
+          }
+        ],
+        "isNovel": true
+      },
+      {
+        "name": "NovelCult",
+        "packageName": "eu.kanade.tachiyomi.novelextension.en.novelcult",
+        "resources": {
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novelcult-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/novelcult/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novelcult-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "6191418059586700153",
+            "name": "NovelCult",
+            "language": "en",
+            "homeUrl": "https://novelcult.com"
           }
         ],
         "isNovel": true
@@ -2182,13 +2270,13 @@
         "name": "NovelFull",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.novelfull",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.novelfull-v1.6.17.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novelfull-v1.6.18.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/novelfull/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.novelfull-v1.6.17.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novelfull-v1.6.18.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106017",
-        "versionName": "1.6.17",
+        "versionCode": "106018",
+        "versionName": "1.6.18",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2204,20 +2292,20 @@
         "name": "NovelHall",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.novelhall",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.novelhall-v1.6.10.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novelhall-v1.6.11.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/novelhall/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.novelhall-v1.6.10.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novelhall-v1.6.11.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106010",
-        "versionName": "1.6.10",
+        "versionCode": "106011",
+        "versionName": "1.6.11",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "8288303759567562418",
             "name": "NovelHall",
             "language": "en",
-            "homeUrl": "https://novelhall.com"
+            "homeUrl": "https://www.novelhall.com"
           }
         ],
         "isNovel": true
@@ -2226,9 +2314,9 @@
         "name": "NovelHi",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.novelhi",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.novelhi-v1.6.6.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novelhi-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/novelhi/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.novelhi-v1.6.6.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novelhi-v1.6.6.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106006",
@@ -2270,9 +2358,9 @@
         "name": "Novelight",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.novelight",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.novelight-v1.6.9.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novelight-v1.6.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/novelight/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.novelight-v1.6.9.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novelight-v1.6.9.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106009",
@@ -2314,13 +2402,13 @@
         "name": "NovelLive",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.novellive",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.novellive-v1.6.18.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novellive-v1.6.19.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.novellive-v1.6.18.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novellive-v1.6.19.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106018",
-        "versionName": "1.6.18",
+        "versionCode": "106019",
+        "versionName": "1.6.19",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2358,13 +2446,13 @@
         "name": "NovelNinja",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.novelninja",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.novelninja-v1.6.12.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novelninja-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.novelninja-v1.6.12.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novelninja-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2402,13 +2490,13 @@
         "name": "NovelPhoenix.net",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.novelphoenixnet",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.novelphoenixnet-v1.6.16.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novelphoenixnet-v1.6.17.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/novelphoenixnet/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.novelphoenixnet-v1.6.16.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novelphoenixnet-v1.6.17.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106016",
-        "versionName": "1.6.16",
+        "versionCode": "106017",
+        "versionName": "1.6.17",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -2424,13 +2512,13 @@
         "name": "Novel Ping",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.novelping",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/8127392/tachiyomi-en.novelping-v1.6.11.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novelping-v1.6.12.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/novelping/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/8127392/tachiyomi-en.novelping-v1.6.11.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novelping-v1.6.12.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106011",
-        "versionName": "1.6.11",
+        "versionCode": "106012",
+        "versionName": "1.6.12",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2443,23 +2531,45 @@
         "isNovel": true
       },
       {
+        "name": "NovelRest",
+        "packageName": "eu.kanade.tachiyomi.novelextension.en.novelrest",
+        "resources": {
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novelrest-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/novelrest/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novelrest-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "3608401362379735613",
+            "name": "NovelRest",
+            "language": "en",
+            "homeUrl": "https://novelrest.vercel.app"
+          }
+        ],
+        "isNovel": true
+      },
+      {
         "name": "NovelsHaven",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.novelshaven",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.novelshaven-v1.6.2.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novelshaven-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/novelshaven/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.novelshaven-v1.6.2.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novelshaven-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "6523401300551356396",
             "name": "NovelsHaven",
             "language": "en",
-            "homeUrl": "https://novelshaventranslations.com"
+            "homeUrl": "https://novelshaven.com"
           }
         ],
         "isNovel": true
@@ -2509,16 +2619,38 @@
         "isNovel": true
       },
       {
+        "name": "NovelsTime",
+        "packageName": "eu.kanade.tachiyomi.novelextension.en.novelstime",
+        "resources": {
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novelstime-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/novelstime/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novelstime-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "1212740958764493734",
+            "name": "NovelsTime",
+            "language": "en",
+            "homeUrl": "https://www.novelstime.com"
+          }
+        ],
+        "isNovel": true
+      },
+      {
         "name": "Novel Updates",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.novelupdates",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.novelupdates-v1.6.20.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novelupdates-v1.6.21.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/novelupdates/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.novelupdates-v1.6.20.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novelupdates-v1.6.21.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106020",
-        "versionName": "1.6.20",
+        "versionCode": "106021",
+        "versionName": "1.6.21",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2622,13 +2754,13 @@
         "name": "PastelTales",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.pasteltales",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.pasteltales-v1.6.12.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.pasteltales-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.pasteltales-v1.6.12.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.pasteltales-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2644,13 +2776,13 @@
         "name": "PawRead",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.pawread",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.pawread-v1.6.6.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.pawread-v1.6.7.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/pawread/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.pawread-v1.6.6.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.pawread-v1.6.7.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106006",
-        "versionName": "1.6.6",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2666,13 +2798,13 @@
         "name": "PenguinSquad",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.penguinsquad",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/8127392/tachiyomi-en.penguinsquad-v1.6.8.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.penguinsquad-v1.6.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/8127392/tachiyomi-en.penguinsquad-v1.6.8.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.penguinsquad-v1.6.9.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106008",
-        "versionName": "1.6.8",
+        "versionCode": "106009",
+        "versionName": "1.6.9",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2688,13 +2820,13 @@
         "name": "R18Novel",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.r18novel",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.r18novel-v1.6.16.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.r18novel-v1.6.17.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/r18novel/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.r18novel-v1.6.16.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.r18novel-v1.6.17.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106016",
-        "versionName": "1.6.16",
+        "versionCode": "106017",
+        "versionName": "1.6.17",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -2710,13 +2842,13 @@
         "name": "Ranobes",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.ranobes",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.ranobes-v1.6.8.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.ranobes-v1.6.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/ranobes/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.ranobes-v1.6.8.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.ranobes-v1.6.9.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106008",
-        "versionName": "1.6.8",
+        "versionCode": "106009",
+        "versionName": "1.6.9",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2732,13 +2864,13 @@
         "name": "Ranovel",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.ranovel",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.ranovel-v1.6.12.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.ranovel-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/ranovel/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.ranovel-v1.6.12.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.ranovel-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2754,13 +2886,13 @@
         "name": "ReadFromNet",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.readfromnet",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.readfromnet-v1.6.8.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.readfromnet-v1.6.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/readfromnet/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.readfromnet-v1.6.8.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.readfromnet-v1.6.9.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106008",
-        "versionName": "1.6.8",
+        "versionCode": "106009",
+        "versionName": "1.6.9",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2820,13 +2952,13 @@
         "name": "ReadNovelFull",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.readnovelfull",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.readnovelfull-v1.6.17.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.readnovelfull-v1.6.18.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.readnovelfull-v1.6.17.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.readnovelfull-v1.6.18.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106017",
-        "versionName": "1.6.17",
+        "versionCode": "106018",
+        "versionName": "1.6.18",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2842,13 +2974,13 @@
         "name": "ReadNovelMtl",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.readnovelmtl",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.readnovelmtl-v1.6.8.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.readnovelmtl-v1.6.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/readnovelmtl/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.readnovelmtl-v1.6.8.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.readnovelmtl-v1.6.9.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106008",
-        "versionName": "1.6.8",
+        "versionCode": "106009",
+        "versionName": "1.6.9",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2864,9 +2996,9 @@
         "name": "ReChapters",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.rechapters",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.rechapters-v1.6.3.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.rechapters-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/rechapters/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.rechapters-v1.6.3.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.rechapters-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -2886,13 +3018,13 @@
         "name": "Reigokai Translations",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.reigokaitranslations",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.reigokaitranslations-v1.6.2.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.reigokaitranslations-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.reigokaitranslations-v1.6.2.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.reigokaitranslations-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2908,9 +3040,9 @@
         "name": "Requiem Translations",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.requiemtranslations",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.requiemtranslations-v1.6.10.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.requiemtranslations-v1.6.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.requiemtranslations-v1.6.10.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.requiemtranslations-v1.6.10.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106010",
@@ -2930,13 +3062,13 @@
         "name": "Royal Road",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.royalroad",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.royalroad-v1.6.10.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.royalroad-v1.6.11.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/royalroad/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.royalroad-v1.6.10.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.royalroad-v1.6.11.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106010",
-        "versionName": "1.6.10",
+        "versionCode": "106011",
+        "versionName": "1.6.11",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3015,6 +3147,28 @@
         "isNovel": true
       },
       {
+        "name": "ScrollersPub",
+        "packageName": "eu.kanade.tachiyomi.novelextension.en.scrollerspub",
+        "resources": {
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.scrollerspub-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/scrollerspub/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.scrollerspub-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "2315365016048480702",
+            "name": "ScrollersPub",
+            "language": "en",
+            "homeUrl": "https://www.scrollerspub.com"
+          }
+        ],
+        "isNovel": true
+      },
+      {
         "name": "Shanghai Fantasy",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.shanghaifantasy",
         "resources": {
@@ -3037,16 +3191,38 @@
         "isNovel": true
       },
       {
+        "name": "Skythewood Translations",
+        "packageName": "eu.kanade.tachiyomi.novelextension.en.skythewood",
+        "resources": {
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.skythewood-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/skythewood/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.skythewood-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2552075784800557988",
+            "name": "Skythewood Translations",
+            "language": "en",
+            "homeUrl": "https://skythewood.blogspot.com"
+          }
+        ],
+        "isNovel": true
+      },
+      {
         "name": "SleepyTranslations",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.sleepytranslations",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.sleepytranslations-v1.6.14.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.sleepytranslations-v1.6.15.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.sleepytranslations-v1.6.14.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.sleepytranslations-v1.6.15.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106014",
-        "versionName": "1.6.14",
+        "versionCode": "106015",
+        "versionName": "1.6.15",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3062,13 +3238,13 @@
         "name": "Sonic MTL",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.sonicmtl",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.sonicmtl-v1.6.13.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.sonicmtl-v1.6.14.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/sonicmtl/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.sonicmtl-v1.6.13.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.sonicmtl-v1.6.14.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106013",
-        "versionName": "1.6.13",
+        "versionCode": "106014",
+        "versionName": "1.6.14",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3106,13 +3282,13 @@
         "name": "Sufficient Velocity",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.sufficientvelocity",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.sufficientvelocity-v1.6.6.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.sufficientvelocity-v1.6.7.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.sufficientvelocity-v1.6.6.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.sufficientvelocity-v1.6.7.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106006",
-        "versionName": "1.6.6",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3128,13 +3304,13 @@
         "name": "TomatoMTL",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.tomatomtl",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.tomatomtl-v1.6.14.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.tomatomtl-v1.6.16.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/tomatomtl/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.tomatomtl-v1.6.14.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.tomatomtl-v1.6.16.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106014",
-        "versionName": "1.6.14",
+        "versionCode": "106016",
+        "versionName": "1.6.16",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3150,13 +3326,13 @@
         "name": "Translatin Otaku",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.translatino",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.translatino-v1.6.13.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.translatino-v1.6.14.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/translatino/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.translatino-v1.6.13.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.translatino-v1.6.14.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106013",
-        "versionName": "1.6.13",
+        "versionCode": "106014",
+        "versionName": "1.6.14",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3172,13 +3348,13 @@
         "name": "TranslationWeaver",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.transweaver",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.transweaver-v1.6.9.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.transweaver-v1.6.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.transweaver-v1.6.9.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.transweaver-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106009",
-        "versionName": "1.6.9",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3194,13 +3370,13 @@
         "name": "UniversalNovel",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.universalnovel",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.universalnovel-v1.6.9.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.universalnovel-v1.6.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.universalnovel-v1.6.9.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.universalnovel-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106009",
-        "versionName": "1.6.9",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3216,13 +3392,13 @@
         "name": "Wattpad",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.wattpad",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.wattpad-v1.6.7.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.wattpad-v1.6.8.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.wattpad-v1.6.7.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.wattpad-v1.6.8.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106007",
-        "versionName": "1.6.7",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3238,13 +3414,13 @@
         "name": "Webnovel Novels",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.webnovel",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.webnovel-v1.6.10.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.webnovel-v1.6.11.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/webnovel/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/08ce10f/tachiyomi-en.webnovel-v1.6.10.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.webnovel-v1.6.11.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106010",
-        "versionName": "1.6.10",
+        "versionCode": "106011",
+        "versionName": "1.6.11",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3411,16 +3587,38 @@
         "isNovel": true
       },
       {
+        "name": "Wuxia World",
+        "packageName": "eu.kanade.tachiyomi.novelextension.en.wuxiaworld",
+        "resources": {
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.wuxiaworld-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/wuxiaworld/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.wuxiaworld-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1129490637313733098",
+            "name": "Wuxia World",
+            "language": "en",
+            "homeUrl": "https://www.wuxiaworld.com"
+          }
+        ],
+        "isNovel": true
+      },
+      {
         "name": "ReadNovelEU",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.wuxiaworldeu",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.wuxiaworldeu-v1.6.8.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.wuxiaworldeu-v1.6.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/wuxiaworldeu/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.wuxiaworldeu-v1.6.8.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.wuxiaworldeu-v1.6.9.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106008",
-        "versionName": "1.6.8",
+        "versionCode": "106009",
+        "versionName": "1.6.9",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3436,13 +3634,13 @@
         "name": "WuxiaWorld.Site",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.wuxiaworldsite",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.wuxiaworldsite-v1.6.12.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.wuxiaworldsite-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/wuxiaworldsite/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-en.wuxiaworldsite-v1.6.12.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.wuxiaworldsite-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3480,13 +3678,13 @@
         "name": "TCandSega",
         "packageName": "eu.kanade.tachiyomi.novelextension.es.tcsega",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-es.tcsega-v1.6.9.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-es.tcsega-v1.6.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-es.tcsega-v1.6.9.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-es.tcsega-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106009",
-        "versionName": "1.6.9",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3502,13 +3700,13 @@
         "name": "LightNovelFR",
         "packageName": "eu.kanade.tachiyomi.novelextension.fr.lightnovelfr",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-fr.lightnovelfr-v1.6.9.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-fr.lightnovelfr-v1.6.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-fr.lightnovelfr-v1.6.9.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-fr.lightnovelfr-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106009",
-        "versionName": "1.6.9",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3524,13 +3722,13 @@
         "name": "MassNovel",
         "packageName": "eu.kanade.tachiyomi.novelextension.fr.massnovel",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-fr.massnovel-v1.6.12.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-fr.massnovel-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-fr.massnovel-v1.6.12.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-fr.massnovel-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3546,13 +3744,13 @@
         "name": "WorldNovel",
         "packageName": "eu.kanade.tachiyomi.novelextension.fr.worldnovel",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-fr.worldnovel-v1.6.12.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-fr.worldnovel-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-fr.worldnovel-v1.6.12.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-fr.worldnovel-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3568,13 +3766,13 @@
         "name": "BacaLightNovel",
         "packageName": "eu.kanade.tachiyomi.novelextension.id.bacalightnovel",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-id.bacalightnovel-v1.6.9.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-id.bacalightnovel-v1.6.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-id.bacalightnovel-v1.6.9.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-id.bacalightnovel-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106009",
-        "versionName": "1.6.9",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3590,13 +3788,13 @@
         "name": "MeioNovel",
         "packageName": "eu.kanade.tachiyomi.novelextension.id.meionovel",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-id.meionovel-v1.6.12.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-id.meionovel-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-id.meionovel-v1.6.12.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-id.meionovel-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3612,13 +3810,13 @@
         "name": "NovelBookID",
         "packageName": "eu.kanade.tachiyomi.novelextension.id.novelbookid",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-id.novelbookid-v1.6.12.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-id.novelbookid-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-id.novelbookid-v1.6.12.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-id.novelbookid-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3634,13 +3832,13 @@
         "name": "SekteNovel",
         "packageName": "eu.kanade.tachiyomi.novelextension.id.sektenovel",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-id.sektenovel-v1.6.9.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-id.sektenovel-v1.6.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-id.sektenovel-v1.6.9.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-id.sektenovel-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106009",
-        "versionName": "1.6.9",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3656,13 +3854,13 @@
         "name": "Vanovel",
         "packageName": "eu.kanade.tachiyomi.novelextension.id.vanovel",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-id.vanovel-v1.6.12.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-id.vanovel-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-id.vanovel-v1.6.12.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-id.vanovel-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3678,13 +3876,13 @@
         "name": "WBNovel",
         "packageName": "eu.kanade.tachiyomi.novelextension.id.wbnovel",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-id.wbnovel-v1.6.12.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-id.wbnovel-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-id.wbnovel-v1.6.12.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-id.wbnovel-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3832,13 +4030,13 @@
         "name": "FortuneEternal",
         "packageName": "eu.kanade.tachiyomi.novelextension.ko.fortuneeternal",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-ko.fortuneeternal-v1.6.12.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-ko.fortuneeternal-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-ko.fortuneeternal-v1.6.12.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-ko.fortuneeternal-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3854,13 +4052,13 @@
         "name": "CentralNovel",
         "packageName": "eu.kanade.tachiyomi.novelextension.pt.centralnovel",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-pt.centralnovel-v1.6.9.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-pt.centralnovel-v1.6.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-pt.centralnovel-v1.6.9.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-pt.centralnovel-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106009",
-        "versionName": "1.6.9",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3876,13 +4074,13 @@
         "name": "NovelLucky",
         "packageName": "eu.kanade.tachiyomi.novelextension.th.novellucky",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-th.novellucky-v1.6.12.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-th.novellucky-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-th.novellucky-v1.6.12.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-th.novellucky-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3898,13 +4096,13 @@
         "name": "EKitaplar",
         "packageName": "eu.kanade.tachiyomi.novelextension.tr.ekitaplar",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-tr.ekitaplar-v1.6.12.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-tr.ekitaplar-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-tr.ekitaplar-v1.6.12.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-tr.ekitaplar-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3920,13 +4118,13 @@
         "name": "KodeksLibrary",
         "packageName": "eu.kanade.tachiyomi.novelextension.tr.kodekslibrary",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-tr.kodekslibrary-v1.6.9.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-tr.kodekslibrary-v1.6.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-tr.kodekslibrary-v1.6.9.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-tr.kodekslibrary-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106009",
-        "versionName": "1.6.9",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3942,13 +4140,13 @@
         "name": "Namevt",
         "packageName": "eu.kanade.tachiyomi.novelextension.tr.namevt",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-tr.namevt-v1.6.9.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-tr.namevt-v1.6.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-tr.namevt-v1.6.9.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-tr.namevt-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106009",
-        "versionName": "1.6.9",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3964,13 +4162,13 @@
         "name": "NovelTR",
         "packageName": "eu.kanade.tachiyomi.novelextension.tr.noveltr",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-tr.noveltr-v1.6.9.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-tr.noveltr-v1.6.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-tr.noveltr-v1.6.9.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-tr.noveltr-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106009",
-        "versionName": "1.6.9",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3986,13 +4184,13 @@
         "name": "RagnarScans",
         "packageName": "eu.kanade.tachiyomi.novelextension.tr.ragnarscans",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-tr.ragnarscans-v1.6.12.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-tr.ragnarscans-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-tr.ragnarscans-v1.6.12.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-tr.ragnarscans-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4008,13 +4206,13 @@
         "name": "TurkceLightNovels",
         "packageName": "eu.kanade.tachiyomi.novelextension.tr.turkcelightnovels",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-tr.turkcelightnovels-v1.6.12.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-tr.turkcelightnovels-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-tr.turkcelightnovels-v1.6.12.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-tr.turkcelightnovels-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4030,13 +4228,13 @@
         "name": "WebNovelOku",
         "packageName": "eu.kanade.tachiyomi.novelextension.tr.webnoveloku",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-tr.webnoveloku-v1.6.12.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-tr.webnoveloku-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-tr.webnoveloku-v1.6.12.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-tr.webnoveloku-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4052,13 +4250,13 @@
         "name": "Qimao",
         "packageName": "eu.kanade.tachiyomi.novelextension.zh.qimao",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-zh.qimao-v1.6.2.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-zh.qimao-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/zh/qimao/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/3205490/tachiyomi-zh.qimao-v1.6.2.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-zh.qimao-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
