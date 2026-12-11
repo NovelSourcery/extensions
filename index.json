@@ -34,38 +34,38 @@
         "name": "LunarX Novels",
         "packageName": "eu.kanade.tachiyomi.novelextension.all.lunarxnovels",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/8127392/tachiyomi-all.lunarxnovels-v1.6.2.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/ed45887/tachiyomi-all.lunarxnovels-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/all/lunarxnovels/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/8127392/tachiyomi-all.lunarxnovels-v1.6.2.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/ed45887/tachiyomi-all.lunarxnovels-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "999659755360204236",
             "name": "LunarX Novels",
             "language": "all",
-            "homeUrl": "https://lunarx.to"
+            "homeUrl": "https://lunarx.cz"
           },
           {
             "id": "2368100912914050830",
             "name": "LunarX Novels",
             "language": "en",
-            "homeUrl": "https://lunarx.to"
+            "homeUrl": "https://lunarx.cz"
           },
           {
             "id": "8715778138842318171",
             "name": "LunarX Novels",
             "language": "id",
-            "homeUrl": "https://lunarx.to"
+            "homeUrl": "https://lunarx.cz"
           },
           {
             "id": "6319806307165654577",
             "name": "LunarX Novels",
             "language": "tl",
-            "homeUrl": "https://lunarx.to"
+            "homeUrl": "https://lunarx.cz"
           }
         ],
         "isNovel": true
@@ -771,21 +771,21 @@
         "isNovel": true
       },
       {
-        "name": "BoxNovel",
+        "name": "NovelNice",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.boxnovel",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.boxnovel-v1.6.14.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/ed45887/tachiyomi-en.boxnovel-v1.6.15.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/boxnovel/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.boxnovel-v1.6.14.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/ed45887/tachiyomi-en.boxnovel-v1.6.15.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106014",
-        "versionName": "1.6.14",
-        "contentWarning": "CONTENT_WARNING_SAFE",
+        "versionCode": "106015",
+        "versionName": "1.6.15",
+        "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "7944537582591806060",
-            "name": "BoxNovel",
+            "name": "NovelNice",
             "language": "en",
             "homeUrl": "https://novelnice.com"
           }
@@ -1566,13 +1566,13 @@
         "name": "KDT Novels",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.kdtnovels",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.kdtnovels-v1.6.7.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/ed45887/tachiyomi-en.kdtnovels-v1.6.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/kdtnovels/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.kdtnovels-v1.6.7.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/ed45887/tachiyomi-en.kdtnovels-v1.6.9.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106007",
-        "versionName": "1.6.7",
+        "versionCode": "106009",
+        "versionName": "1.6.9",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -2402,13 +2402,13 @@
         "name": "NovelLive",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.novellive",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novellive-v1.6.19.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/ed45887/tachiyomi-en.novellive-v1.6.20.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4440099/tachiyomi-en.novellive-v1.6.19.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/ed45887/tachiyomi-en.novellive-v1.6.20.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106019",
-        "versionName": "1.6.19",
+        "versionCode": "106020",
+        "versionName": "1.6.20",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
