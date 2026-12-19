@@ -97,13 +97,13 @@
         "name": "WTR-LAB",
         "packageName": "eu.kanade.tachiyomi.novelextension.all.wtrlab",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/9d61d08/tachiyomi-all.wtrlab-v1.6.19.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/bd4328a/tachiyomi-all.wtrlab-v1.6.20.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/all/wtrlab/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/9d61d08/tachiyomi-all.wtrlab-v1.6.19.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/bd4328a/tachiyomi-all.wtrlab-v1.6.20.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106019",
-        "versionName": "1.6.19",
+        "versionCode": "106020",
+        "versionName": "1.6.20",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
