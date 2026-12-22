@@ -10,6 +10,28 @@
   "extensionList": {
     "extensions": [
       {
+        "name": "Asianfanfics",
+        "packageName": "eu.kanade.tachiyomi.novelextension.all.asianfanfics",
+        "resources": {
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/838a38c/tachiyomi-all.asianfanfics-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/all/asianfanfics/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/838a38c/tachiyomi-all.asianfanfics-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "1209875535310282845",
+            "name": "Asianfanfics",
+            "language": "all",
+            "homeUrl": "https://www.asianfanfics.com"
+          }
+        ],
+        "isNovel": true
+      },
+      {
         "name": "Calibre",
         "packageName": "eu.kanade.tachiyomi.novelextension.all.calibre",
         "resources": {
@@ -27,6 +49,70 @@
             "name": "Calibre",
             "language": "all",
             "homeUrl": "http://192.168.1.10:8080"
+          }
+        ],
+        "isNovel": true
+      },
+      {
+        "name": "Project Gutenberg",
+        "packageName": "eu.kanade.tachiyomi.novelextension.all.gutenberg",
+        "resources": {
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/838a38c/tachiyomi-all.gutenberg-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/all/gutenberg/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/838a38c/tachiyomi-all.gutenberg-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2157571920429513643",
+            "name": "Project Gutenberg",
+            "language": "all",
+            "homeUrl": "https://www.gutenberg.org"
+          },
+          {
+            "id": "642359365256678115",
+            "name": "Project Gutenberg",
+            "language": "fr",
+            "homeUrl": "https://www.gutenberg.org"
+          },
+          {
+            "id": "8475995011358686298",
+            "name": "Project Gutenberg",
+            "language": "de",
+            "homeUrl": "https://www.gutenberg.org"
+          },
+          {
+            "id": "14974396047082122",
+            "name": "Project Gutenberg",
+            "language": "es",
+            "homeUrl": "https://www.gutenberg.org"
+          },
+          {
+            "id": "5664081506213134408",
+            "name": "Project Gutenberg",
+            "language": "it",
+            "homeUrl": "https://www.gutenberg.org"
+          },
+          {
+            "id": "249037980496083005",
+            "name": "Project Gutenberg",
+            "language": "nl",
+            "homeUrl": "https://www.gutenberg.org"
+          },
+          {
+            "id": "1543667718571885645",
+            "name": "Project Gutenberg",
+            "language": "fi",
+            "homeUrl": "https://www.gutenberg.org"
+          },
+          {
+            "id": "4134502890359038433",
+            "name": "Project Gutenberg",
+            "language": "pt",
+            "homeUrl": "https://www.gutenberg.org"
           }
         ],
         "isNovel": true
@@ -970,6 +1056,50 @@
         "isNovel": true
       },
       {
+        "name": "Derox Zone",
+        "packageName": "eu.kanade.tachiyomi.novelextension.en.deroxzone",
+        "resources": {
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/838a38c/tachiyomi-en.deroxzone-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/deroxzone/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/838a38c/tachiyomi-en.deroxzone-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7984017527363503629",
+            "name": "Derox Zone",
+            "language": "en",
+            "homeUrl": "https://deroxzone.com"
+          }
+        ],
+        "isNovel": true
+      },
+      {
+        "name": "Diva Scans",
+        "packageName": "eu.kanade.tachiyomi.novelextension.en.divascans",
+        "resources": {
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/838a38c/tachiyomi-en.divascans-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/divascans/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/838a38c/tachiyomi-en.divascans-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "5481739102875145368",
+            "name": "Diva Scans",
+            "language": "en",
+            "homeUrl": "https://divascans.org"
+          }
+        ],
+        "isNovel": true
+      },
+      {
         "name": "Divine Dao Library",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.divinedaolibrary",
         "resources": {
@@ -1559,6 +1689,28 @@
             "name": "KatReadingCafe",
             "language": "en",
             "homeUrl": "https://katreadingcafe.com"
+          }
+        ],
+        "isNovel": true
+      },
+      {
+        "name": "Kayn Scans",
+        "packageName": "eu.kanade.tachiyomi.novelextension.en.kaynscans",
+        "resources": {
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/838a38c/tachiyomi-en.kaynscans-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/kaynscans/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/838a38c/tachiyomi-en.kaynscans-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "3406901199711327034",
+            "name": "Kayn Scans",
+            "language": "en",
+            "homeUrl": "https://kaynscans.com"
           }
         ],
         "isNovel": true
@@ -2708,6 +2860,28 @@
         "isNovel": true
       },
       {
+        "name": "OpenChapter",
+        "packageName": "eu.kanade.tachiyomi.novelextension.en.openchapter",
+        "resources": {
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/838a38c/tachiyomi-en.openchapter-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/openchapter/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/838a38c/tachiyomi-en.openchapter-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1812924592550393011",
+            "name": "OpenChapter",
+            "language": "en",
+            "homeUrl": "https://openchapter.io"
+          }
+        ],
+        "isNovel": true
+      },
+      {
         "name": "OpenQuill",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.openquill",
         "resources": {
@@ -3258,6 +3432,28 @@
         "isNovel": true
       },
       {
+        "name": "Standard Ebooks",
+        "packageName": "eu.kanade.tachiyomi.novelextension.en.standardebooks",
+        "resources": {
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/838a38c/tachiyomi-en.standardebooks-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/standardebooks/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/838a38c/tachiyomi-en.standardebooks-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "3505754692792367245",
+            "name": "Standard Ebooks",
+            "language": "en",
+            "homeUrl": "https://standardebooks.org"
+          }
+        ],
+        "isNovel": true
+      },
+      {
         "name": "StorySeedling",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.storyseedling",
         "resources": {
@@ -3385,6 +3581,28 @@
             "name": "UniversalNovel",
             "language": "en",
             "homeUrl": "https://universalnovel.com"
+          }
+        ],
+        "isNovel": true
+      },
+      {
+        "name": "Valir Scans",
+        "packageName": "eu.kanade.tachiyomi.novelextension.en.valirscans",
+        "resources": {
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/838a38c/tachiyomi-en.valirscans-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/valirscans/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/838a38c/tachiyomi-en.valirscans-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5399846924306111232",
+            "name": "Valir Scans",
+            "language": "en",
+            "homeUrl": "https://valirscans.org"
           }
         ],
         "isNovel": true
