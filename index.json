@@ -1477,14 +1477,14 @@
         "name": "FUCKNOVELPIA",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.fucknovelpia",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/9d61d08/tachiyomi-en.fucknovelpia-v1.6.12.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4d90466/tachiyomi-en.fucknovelpia-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/fucknovelpia/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/9d61d08/tachiyomi-en.fucknovelpia-v1.6.12.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4d90466/tachiyomi-en.fucknovelpia-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
-        "contentWarning": "CONTENT_WARNING_SAFE",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
+        "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "4776466639710929174",
@@ -2027,14 +2027,14 @@
         "name": "Lunox Scans",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.lunoxscans",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/9d61d08/tachiyomi-en.lunoxscans-v1.6.13.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4d90466/tachiyomi-en.lunoxscans-v1.6.14.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/lunoxscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/9d61d08/tachiyomi-en.lunoxscans-v1.6.13.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4d90466/tachiyomi-en.lunoxscans-v1.6.14.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106013",
-        "versionName": "1.6.13",
-        "contentWarning": "CONTENT_WARNING_SAFE",
+        "versionCode": "106014",
+        "versionName": "1.6.14",
+        "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "7447920853423703003",
@@ -3498,6 +3498,28 @@
         "isNovel": true
       },
       {
+        "name": "TheNovel",
+        "packageName": "eu.kanade.tachiyomi.novelextension.en.thenovel",
+        "resources": {
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4d90466/tachiyomi-en.thenovel-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/thenovel/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4d90466/tachiyomi-en.thenovel-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "6594506647941519287",
+            "name": "TheNovel",
+            "language": "en",
+            "homeUrl": "https://thenovel.net"
+          }
+        ],
+        "isNovel": true
+      },
+      {
         "name": "TomatoMTL",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.tomatomtl",
         "resources": {
@@ -3853,14 +3875,14 @@
         "name": "WuxiaWorld.Site",
         "packageName": "eu.kanade.tachiyomi.novelextension.en.wuxiaworldsite",
         "resources": {
-          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/9d61d08/tachiyomi-en.wuxiaworldsite-v1.6.14.apk",
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4d90466/tachiyomi-en.wuxiaworldsite-v1.6.15.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/wuxiaworldsite/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/9d61d08/tachiyomi-en.wuxiaworldsite-v1.6.14.jar"
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4d90466/tachiyomi-en.wuxiaworldsite-v1.6.15.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106014",
-        "versionName": "1.6.14",
-        "contentWarning": "CONTENT_WARNING_SAFE",
+        "versionCode": "106015",
+        "versionName": "1.6.15",
+        "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "5694100292271268446",
@@ -3889,6 +3911,28 @@
             "name": "XNovel",
             "language": "en",
             "homeUrl": "https://xnovel.me"
+          }
+        ],
+        "isNovel": true
+      },
+      {
+        "name": "YoruNook",
+        "packageName": "eu.kanade.tachiyomi.novelextension.en.yorunook",
+        "resources": {
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/4d90466/tachiyomi-en.yorunook-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/yorunook/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/4d90466/tachiyomi-en.yorunook-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "4541073459044698263",
+            "name": "YoruNook",
+            "language": "en",
+            "homeUrl": "https://yorunook.com"
           }
         ],
         "isNovel": true
