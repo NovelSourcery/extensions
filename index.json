@@ -3938,6 +3938,28 @@
         "isNovel": true
       },
       {
+        "name": "Zeus Translations",
+        "packageName": "eu.kanade.tachiyomi.novelextension.en.zeustranslations",
+        "resources": {
+          "apkUrl": "https://github.com/NovelSourcery/extensions/releases/download/b480f65/tachiyomi-en.zeustranslations-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/novelsourcery/extensions-source@main/src/en/zeustranslations/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/NovelSourcery/extensions/releases/download/b480f65/tachiyomi-en.zeustranslations-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "4071876868636987244",
+            "name": "Zeus Translations",
+            "language": "en",
+            "homeUrl": "https://zeustranslations.blogspot.com"
+          }
+        ],
+        "isNovel": true
+      },
+      {
         "name": "TCandSega",
         "packageName": "eu.kanade.tachiyomi.novelextension.es.tcsega",
         "resources": {
